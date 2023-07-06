@@ -1,11 +1,11 @@
 Getting Started with the templates will require some prerequisite setup.
 
-# Install the SmartConnect Change Tracking Extension (BC)
+# SmartConnect Change Tracking Extension
 
-# Install the ConnectWise Business Central Extension (BC)
+# ConnectWise Business Central Extension
 
-# Install the ConnectWise REST Connector (SmartConnect)
+# ConnectWise REST Connector
 
-# Add a Business Central Connector (SmartConnect)
+# Business Central Connector
 
-# Import the template integrations (SmartConnect)
+# Import the template integrations

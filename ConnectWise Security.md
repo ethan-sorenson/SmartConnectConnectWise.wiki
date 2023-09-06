@@ -3,7 +3,7 @@ In cases when you don't want to use the Admin role you can create a custom secur
 
 In order to create a custom security role in ConnectWise PSA navigate to System> Security Roles and grant the permissions described below.
 
-After creating a security role with relevant permissions assign this security role to the integration user [API Member](Getting-Started.md#create-your-api-member).  
+After creating a security role with relevant permissions assign this security role to the integration user [API Member](Getting-Started#create-your-api-member).  
 
 *Note: An additional Manage license is NOT required to have an API Member assigned with a Security Role.*
 

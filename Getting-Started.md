@@ -24,7 +24,7 @@ In order for the integration to work correctly, we will need to make sure your A
 The following steps will walk you through how to create your API Member to connect with Mobius.
 1. Log into ConnectWise PSA and navigate to: **System** > **Members** > **API Members** tab.
 2. Then click the **(+)** to create a new API member. You will want the Member ID and Name to be easily identified for your connection to SmartConnect.
-3. The **Role ID** can be *Admin* or custom defined role setup according to [this article](./ConnectWise%20Security.md).
+3. The **Role ID** can be *Admin* or custom defined role setup according to [this article](./ConnectWise%20Security).
  ![Imgur](https://i.imgur.com/S7N8HLJ.png)
 4. Click **Save**.
 5. After saving, click **API Keys**.
@@ -37,7 +37,7 @@ The following steps will walk you through how to create your API Member to conne
 ![Imgur](https://i.imgur.com/BDnffzJ.png)
 ## Business Central Setup
 There are some customization requirements in Business Central. These customizations can be configured using these two extensions.
-1. SmartConnect Change Tracking Extension can be installed from [App Source](https://appsource.microsoft.com/en-us/product/dynamics-365-business-central/PUBID.eone_solutions%7CAID.smartconnect_ct%7CPAPPID.5a676050-63c8-4492-838d-53fed19d3653?tab=Overview). Configuration and troubelshoting steps can be found in [this article](https://www.eonesolutions.com/help-article/configure-a-business-central-change-data-source/).
+1. SmartConnect Change Tracking Extension can be installed from [App Source](https://appsource.microsoft.com/en-us/product/dynamics-365-business-central/PUBID.eone_solutions%7CAID.smartconnect_ct%7CPAPPID.5a676050-63c8-4492-838d-53fed19d3653?tab=Overview). Configuration and troubleshooting steps can be found in [this article](https://www.eonesolutions.com/help-article/configure-a-business-central-change-data-source/).
 2. The SmartConnect for ConnectWise customizations Extension full install instructions can be found here.
 
 ## SmartConnect Setup

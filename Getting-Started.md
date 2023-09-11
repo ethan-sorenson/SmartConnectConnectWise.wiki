@@ -38,12 +38,12 @@ The following steps will walk you through how to create your API Member to conne
 ## Business Central Setup
 There are some customization requirements in Business Central. These customizations can be configured using these two extensions.
 1. SmartConnect Change Tracking Extension can be installed from [App Source](https://appsource.microsoft.com/en-us/product/dynamics-365-business-central/PUBID.eone_solutions%7CAID.smartconnect_ct%7CPAPPID.5a676050-63c8-4492-838d-53fed19d3653?tab=Overview). Configuration and troubleshooting steps can be found in [this article](https://www.eonesolutions.com/help-article/configure-a-business-central-change-data-source/).
-2. The SmartConnect for ConnectWise customizations Extension full install instructions can be found here.
+2. The SmartConnect for ConnectWise customizations Extension full install instructions can be found [here](https://github.com/ethan-sorenson/SmartConnectConnectWise/tree/main/Business%20Central%20Extension).
 
 ## SmartConnect Setup
 Before the integration templates can be installed to Business Central, you will need to setup the ConnectWise and Business Central Connectors.
 # 1. Import the ConnectWise REST Connector Definition
-   1. Download the [ConnectWise 1.0.0.1.json] file.
+   1. Download the [ConnectWise 1.0.0.1.json](https://github.com/ethan-sorenson/SmartConnectConnectWise/tree/main/REST%20Connector) file.
    2. Import this into **SmartConnect** > **Maintenance** > **REST Services**.
 
 ![Imgur](https://i.imgur.com/Xt1vUXI.png)
@@ -62,4 +62,4 @@ Before the integration templates can be installed to Business Central, you will 
    3. Select **Dynamics 365 Business Central OData** as the connector.
    4. Follow the instructions in [this article](https://smartconnect.eonesolutions.com/knowledge-base/connecting-to-dynamics-365-business-central-using-an-oauth-token) to configure the connector.
 ## Template Integrations
-After all the above setup is completed, you are ready to import the integrations. The integrations can be [found here] with full documentation for each standard integration.
+After all the above setup is completed, you are ready to import the integrations. The integrations can be [found here](https://github.com/ethan-sorenson/SmartConnectConnectWise/tree/main/BC%20SmartConnect%20Maps) with full documentation for each standard integration.

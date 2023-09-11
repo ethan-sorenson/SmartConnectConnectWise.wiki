@@ -3,4 +3,4 @@ The templates and provided Business Central extension are configured to work wit
 
 **Note Customization of the extension is not a service offered by eOne and will require customization by your Value Added Reseller (VAR).*
 
-The extension and full documentation can be found [here]([https://](https://github.com/ethan-sorenson/SmartConnectConnectWise/tree/Prerelease/Business%20Central%20Extension)).
+The extension and full documentation can be found [here](https://github.com/ethan-sorenson/SmartConnectConnectWise/tree/main/Business%20Central%20Extension).
